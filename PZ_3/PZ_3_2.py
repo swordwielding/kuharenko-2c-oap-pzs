@@ -2,28 +2,24 @@
 # каждой переменной сумму этих значений, а если равны, то присвоить переменным
 # нулевые значения. Вывести новые значения переменных A и B
 
-a = int(input("введите целове число №1: "))
-b = int(input("введите целове число №2: "))
-
-while type(a) != int:
+while True:
     try:
-        a = int(a)
+        a = int(input("Введите целое число №1: "))
+        break
     except ValueError:
-        print("число введено неппраивльо")
-        a = int(input("введите целове число №1: "))
+        print("Число введено неправильно")
 
-while type(b) != int:
+while True:
     try:
-        b = int(b)
+        b = int(input("Введите целое число №2: "))
+        break
     except ValueError:
-        print("число введено неппраивльо")
-        b = int(input("введите целове число №2: "))
+        print("Число введено неправильно")
 
 if a == b:
     a = 0
     b = 0
 else:
-    a = a+b
-    b = a+b
+    a, b = a + b, a + b
 
-print(a, b)
+print("Новые значения:", a, b)
