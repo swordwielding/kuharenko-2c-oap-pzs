@@ -17,11 +17,9 @@ def input_three_floats(set_name):
         except ValueError:
             print("Ошибка: все три значения должны быть числами.")
 
-# Ввод двух наборов
 A1, B1, C1 = input_three_floats("набора 1")
 A2, B2, C2 = input_three_floats("набора 2")
 
-# Выполняем сдвиг
 A1, B1, C1 = ShiftLeft3(A1, B1, C1)
 A2, B2, C2 = ShiftLeft3(A2, B2, C2)
 
